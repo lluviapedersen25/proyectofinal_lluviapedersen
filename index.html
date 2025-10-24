@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Votación Paraguaya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🍽️ Votación Paraguaya</h1>
+        <div class="search-bar">
+            <input type="text" placeholder="Buscar plato...">
+            <button id="loginBtn">Login</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="plato">
+            <h2>Chipa</h2>
+            <img src="Chipaguasu.webp" alt="Chipaguasu Paraguaya">
+            <p>Es un pastel elaborado con granos de maiz, cebolla y queso paraguay.</p>
+            <button class="like-btn" onclick="addVote(0)">❤️ 0 votos</button>
+        </section>
+
+        <section class="plato">
+            <h2>Sopa Paraguaya</h2>
+            <img src="sopa_paraguaya.jpg" alt="Sopa paraguaya">
+            <p>Es un alimento tradicional de la cocina Paraguay, similar al pan de maiz, esponjoso y suave.</p>
+            <button class="like-btn" onclick="addVote(1)">❤️ 0 votos</button>
+        </section>
+
+        <aside>
+            <h3>📊 Resultado</h3>
+            <p id="resultado">Aún no hay votos.</p>
+            <button id="resetBtn" onclick="resetVotes()">Reiniciar Votación</button>
+        </aside>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
